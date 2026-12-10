@@ -10,7 +10,7 @@ importers:
     devDependencies:
       '@prisma/client':
         specifier: ^7.10.1
-        version: 7.10.1(prisma@8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1))(typescript@5.9.3)
+        version: 7.10.1(prisma@8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@types/react@19.3.3)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1))(typescript@5.9.3)
       concurrently:
         specifier: ^9.1.2
         version: 9.2.5
@@ -19,7 +19,7 @@ importers:
         version: 3.10.2
       prisma:
         specifier: 8.0.0-rc.40
-        version: 8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1)
+        version: 8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@types/react@19.3.3)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1)
 
   client:
     dependencies:
@@ -45,6 +45,12 @@ importers:
         specifier: ^6.0.5
         version: 6.4.6(@types/node@22.20.7)(jiti@1.21.7)(tsx@4.23.15)(yaml@2.9.1)
     devDependencies:
+      '@types/react':
+        specifier: ^19.3.3
+        version: 19.3.3
+      '@types/react-dom':
+        specifier: ^19.3.0
+        version: 19.3.0(@types/react@19.3.3)
       autoprefixer:
         specifier: ^10.4.20
         version: 10.7.1(postcss@8.5.34)
@@ -1318,6 +1324,14 @@ packages:
   '@types/range-parser@1.2.7':
     resolution: {integrity: sha512-hKormJbkJqzQGhziax5PItDUTMAM9uE2XXQmM37dyd4hVM+5aVl7oVxMVUiVQn2oCQFN/LKCZdvSM0pFRqbSmQ==}
 
+  '@types/react-dom@19.3.0':
+    resolution: {integrity: sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q==}
+    peerDependencies:
+      '@types/react': ^19.3.0
+
+  '@types/react@19.3.3':
+    resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
+
   '@types/send@1.2.1':
     resolution: {integrity: sha512-arsCikDvlU99zl1g69TcAB3mzZPpxgw0UQnaHeC1Nwb015xp8bknZv5rIfri9xTOcMuaVgvabfIRA7PSZVuZIQ==}
 
@@ -1827,6 +1841,9 @@ packages:
     resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
+  csstype@3.2.4:
+    resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
+
   debug@2.6.9:
     resolution: {integrity: sha512-bC7ElrdJaJnPbAP+1EotYvqZsb3ecl5wi6Bfi6BJTUcNowp6cvspg0jXznRTKDjm/E7AdgFBVeAPVMNcKGsHMA==}
     peerDependencies:
@@ -1899,6 +1916,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -3284,13 +3302,13 @@ snapshots:
       chokidar: 5.0.0
       rolldown: 1.2.16
 
-  '@alchemy.run/prisma@2.0.0-beta.87(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@prisma/orm-postgres@8.0.0-rc.28(d8572bad586284acc3be450c566fe1e5))(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(alchemy@2.0.0-beta.87(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(effect@4.1.4)(ws@8.23.1))(effect@4.1.4)(prisma@8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1))(typescript@5.9.3)(ws@8.23.1)':
+  '@alchemy.run/prisma@2.0.0-beta.87(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@prisma/orm-postgres@8.0.0-rc.28(d8572bad586284acc3be450c566fe1e5))(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(alchemy@2.0.0-beta.87(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/react@19.3.3)(effect@4.1.4)(ws@8.23.1))(effect@4.1.4)(prisma@8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@types/react@19.3.3)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1))(typescript@5.9.3)(ws@8.23.1)':
     dependencies:
       '@distilled.cloud/aws': 1.0.0-rc.20(effect@4.1.4)
       '@distilled.cloud/core': 1.0.0-rc.20(effect@4.1.4)
       '@distilled.cloud/prisma': 1.0.0-rc.20(effect@4.1.4)
       '@prisma/dev': 0.25.2(typescript@5.9.3)
-      alchemy: 2.0.0-beta.87(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(effect@4.1.4)(ws@8.23.1)
+      alchemy: 2.0.0-beta.87(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/react@19.3.3)(effect@4.1.4)(ws@8.23.1)
       effect: 4.1.4
       rolldown: 1.2.16
     optionalDependencies:
@@ -3298,13 +3316,15 @@ snapshots:
       '@effect/platform-node': 4.1.4(effect@4.1.4)(redis@6.4.0)
       '@prisma/orm-postgres': 8.0.0-rc.28(d8572bad586284acc3be450c566fe1e5)
       '@vercel/nft': 1.11.18(rollup@4.70.0)(supports-color@8.1.1)
-      prisma: 8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1)
+      prisma: 8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@types/react@19.3.3)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1)
       ws: 8.23.1
     transitivePeerDependencies:
       - typescript
       - vite
 
-  '@alchemy.run/sigil@0.1.0-alpha.4': {}
+  '@alchemy.run/sigil@0.1.0-alpha.4(@types/react@19.3.3)':
+    optionalDependencies:
+      '@types/react': 19.3.3
 
   '@alloc/quick-lru@5.3.0': {}
 
@@ -3761,19 +3781,19 @@ snapshots:
       prisma: 6.19.3(magicast@0.5.5)(typescript@5.9.3)
       typescript: 5.9.3
 
-  '@prisma/client@7.10.1(prisma@8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1))(typescript@5.9.3)':
+  '@prisma/client@7.10.1(prisma@8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@types/react@19.3.3)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1))(typescript@5.9.3)':
     dependencies:
       '@prisma/client-runtime-utils': 7.10.1
     optionalDependencies:
-      prisma: 8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1)
+      prisma: 8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@types/react@19.3.3)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1)
       typescript: 5.9.3
 
-  '@prisma/composer-cli@0.41.2(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@prisma/cli-engine@0.10.4(@prisma/management-api-sdk@1.110.0)(magicast@0.5.5))(arktype@2.2.10)(ws@8.23.1)':
+  '@prisma/composer-cli@0.41.2(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@prisma/cli-engine@0.10.4(@prisma/management-api-sdk@1.110.0)(magicast@0.5.5))(@types/react@19.3.3)(arktype@2.2.10)(ws@8.23.1)':
     dependencies:
       '@prisma/cli-engine': 0.10.4(@prisma/management-api-sdk@1.110.0)(magicast@0.5.5)
-      '@prisma/composer': 0.41.2(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(arktype@2.2.10)(ws@8.23.1)
+      '@prisma/composer': 0.41.2(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/react@19.3.3)(arktype@2.2.10)(ws@8.23.1)
       '@prisma/management-api-sdk': 1.110.0
-      alchemy: 2.0.0-beta.87(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(effect@4.1.4)(ws@8.23.1)
+      alchemy: 2.0.0-beta.87(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/react@19.3.3)(effect@4.1.4)(ws@8.23.1)
       effect: 4.1.4
       esbuild: 0.28.2
     transitivePeerDependencies:
@@ -3787,21 +3807,21 @@ snapshots:
       - ws
       - zod
 
-  '@prisma/composer-prisma-cloud@0.41.2(@prisma/cli-engine@0.10.4(@prisma/management-api-sdk@1.110.0)(magicast@0.5.5))(@prisma/orm-framework@8.0.0-rc.28(typescript@5.9.3))(@prisma/orm-postgres@8.0.0-rc.28(d8572bad586284acc3be450c566fe1e5))(@types/pg@8.23.1)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(magicast@0.5.5)(pg@8.23.1)(prisma@8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1))(redis@6.4.0)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1)':
+  '@prisma/composer-prisma-cloud@0.41.2(@prisma/cli-engine@0.10.4(@prisma/management-api-sdk@1.110.0)(magicast@0.5.5))(@prisma/orm-framework@8.0.0-rc.28(typescript@5.9.3))(@prisma/orm-postgres@8.0.0-rc.28(d8572bad586284acc3be450c566fe1e5))(@types/pg@8.23.1)(@types/react@19.3.3)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(magicast@0.5.5)(pg@8.23.1)(prisma@8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@types/react@19.3.3)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1))(redis@6.4.0)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1)':
     dependencies:
-      '@alchemy.run/prisma': 2.0.0-beta.87(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@prisma/orm-postgres@8.0.0-rc.28(d8572bad586284acc3be450c566fe1e5))(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(alchemy@2.0.0-beta.87(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(effect@4.1.4)(ws@8.23.1))(effect@4.1.4)(prisma@8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1))(typescript@5.9.3)(ws@8.23.1)
+      '@alchemy.run/prisma': 2.0.0-beta.87(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@prisma/orm-postgres@8.0.0-rc.28(d8572bad586284acc3be450c566fe1e5))(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(alchemy@2.0.0-beta.87(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/react@19.3.3)(effect@4.1.4)(ws@8.23.1))(effect@4.1.4)(prisma@8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@types/react@19.3.3)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1))(typescript@5.9.3)(ws@8.23.1)
       '@distilled.cloud/prisma': 1.0.0-rc.20(effect@4.1.4)
       '@effect/platform-bun': 4.1.4(effect@4.1.4)
       '@effect/platform-node': 4.1.4(effect@4.1.4)(redis@6.4.0)
       '@effect/platform-node-shared': 4.1.4(effect@4.1.4)
-      '@prisma/composer': 0.41.2(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(arktype@2.2.10)(ws@8.23.1)
+      '@prisma/composer': 0.41.2(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/react@19.3.3)(arktype@2.2.10)(ws@8.23.1)
       '@prisma/dev': 0.25.2(typescript@5.9.3)
       '@prisma/management-api-sdk': 1.110.0
       '@prisma/orm-postgres': 8.0.0-rc.28(d8572bad586284acc3be450c566fe1e5)
       '@prisma/orm-toolchain': 8.0.0-rc.28(@prisma/cli-engine@0.10.4(@prisma/management-api-sdk@1.110.0)(magicast@0.5.5))(@prisma/orm-framework@8.0.0-rc.28(typescript@5.9.3))(magicast@0.5.5)(typescript@5.9.3)
       '@standard-schema/spec': 1.1.0
       '@types/pg': 8.23.1
-      alchemy: 2.0.0-beta.87(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(effect@4.1.4)(ws@8.23.1)
+      alchemy: 2.0.0-beta.87(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/react@19.3.3)(effect@4.1.4)(ws@8.23.1)
       arktype: 2.2.10
       effect: 4.1.4
       jose: 6.3.0
@@ -3837,11 +3857,11 @@ snapshots:
       - ws
       - zod
 
-  '@prisma/composer@0.41.2(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(arktype@2.2.10)(ws@8.23.1)':
+  '@prisma/composer@0.41.2(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/react@19.3.3)(arktype@2.2.10)(ws@8.23.1)':
     dependencies:
       '@prisma/management-api-sdk': 1.110.0
       '@standard-schema/spec': 1.1.0
-      alchemy: 2.0.0-beta.87(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(effect@4.1.4)(ws@8.23.1)
+      alchemy: 2.0.0-beta.87(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/react@19.3.3)(effect@4.1.4)(ws@8.23.1)
       dotenv-flow: 4.1.0
       effect: 4.1.4
       esbuild: 0.28.2
@@ -4339,6 +4359,14 @@ snapshots:
 
   '@types/range-parser@1.2.7': {}
 
+  '@types/react-dom@19.3.0(@types/react@19.3.3)':
+    dependencies:
+      '@types/react': 19.3.3
+
+  '@types/react@19.3.3':
+    dependencies:
+      csstype: 3.2.4
+
   '@types/send@1.2.1':
     dependencies:
       '@types/node': 22.20.7
@@ -4481,10 +4509,10 @@ snapshots:
       json-schema-traverse: 1.0.0
       require-from-string: 2.0.2
 
-  alchemy@2.0.0-beta.87(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(effect@4.1.4)(ws@8.23.1):
+  alchemy@2.0.0-beta.87(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/react@19.3.3)(effect@4.1.4)(ws@8.23.1):
     dependencies:
       '@alchemy.run/node-utils': 2.0.0-beta.87
-      '@alchemy.run/sigil': 0.1.0-alpha.4
+      '@alchemy.run/sigil': 0.1.0-alpha.4(@types/react@19.3.3)
       capnweb: 0.12.0
       effect: 4.1.4
       fflate: 0.8.3
@@ -4780,6 +4808,8 @@ snapshots:
       path-key: 3.1.1
       shebang-command: 2.0.0
       which: 2.0.2
+
+  csstype@3.2.4: {}
 
   debug@2.6.9(supports-color@8.1.1):
     dependencies:
@@ -5556,13 +5586,13 @@ snapshots:
     transitivePeerDependencies:
       - magicast
 
-  prisma@8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1):
+  prisma@8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@types/react@19.3.3)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1):
     dependencies:
       '@manypkg/tools': 2.1.2
       '@prisma/cli-engine': 0.10.4(@prisma/management-api-sdk@1.110.0)(magicast@0.5.5)
-      '@prisma/composer': 0.41.2(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(arktype@2.2.10)(ws@8.23.1)
-      '@prisma/composer-cli': 0.41.2(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@prisma/cli-engine@0.10.4(@prisma/management-api-sdk@1.110.0)(magicast@0.5.5))(arktype@2.2.10)(ws@8.23.1)
-      '@prisma/composer-prisma-cloud': 0.41.2(@prisma/cli-engine@0.10.4(@prisma/management-api-sdk@1.110.0)(magicast@0.5.5))(@prisma/orm-framework@8.0.0-rc.28(typescript@5.9.3))(@prisma/orm-postgres@8.0.0-rc.28(d8572bad586284acc3be450c566fe1e5))(@types/pg@8.23.1)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(magicast@0.5.5)(pg@8.23.1)(prisma@8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1))(redis@6.4.0)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1)
+      '@prisma/composer': 0.41.2(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/react@19.3.3)(arktype@2.2.10)(ws@8.23.1)
+      '@prisma/composer-cli': 0.41.2(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@prisma/cli-engine@0.10.4(@prisma/management-api-sdk@1.110.0)(magicast@0.5.5))(@types/react@19.3.3)(arktype@2.2.10)(ws@8.23.1)
+      '@prisma/composer-prisma-cloud': 0.41.2(@prisma/cli-engine@0.10.4(@prisma/management-api-sdk@1.110.0)(magicast@0.5.5))(@prisma/orm-framework@8.0.0-rc.28(typescript@5.9.3))(@prisma/orm-postgres@8.0.0-rc.28(d8572bad586284acc3be450c566fe1e5))(@types/pg@8.23.1)(@types/react@19.3.3)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(magicast@0.5.5)(pg@8.23.1)(prisma@8.0.0-rc.40(@effect/platform-bun@4.1.4(effect@4.1.4))(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.4.0))(@types/pg@8.23.1)(@types/react@19.3.3)(@vercel/nft@1.11.18(rollup@4.70.0)(supports-color@8.1.1))(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(rollup@4.70.0)(supports-color@8.1.1)(temporal-polyfill@1.0.9)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1))(redis@6.4.0)(tsx@4.23.15)(typescript@5.9.3)(ws@8.23.1)
       '@prisma/compute-sdk': 0.53.0(@prisma/management-api-sdk@1.110.0)(bare-buffer@3.7.4)(rollup@4.70.0)(supports-color@8.1.1)
       '@prisma/management-api-sdk': 1.110.0
       '@prisma/orm-family-sql': 8.0.0-rc.28(@prisma/orm-framework@8.0.0-rc.28(typescript@5.9.3))(@prisma/orm-toolchain@8.0.0-rc.28(@prisma/cli-engine@0.10.4(@prisma/management-api-sdk@1.110.0)(magicast@0.5.5))(@prisma/orm-framework@8.0.0-rc.28(typescript@5.9.3))(magicast@0.5.5)(typescript@5.9.3))(typescript@5.9.3)
