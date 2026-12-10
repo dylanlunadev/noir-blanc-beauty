@@ -1,4 +1,5 @@
 import { Router } from 'express';
+import type { Category, Prisma, SkinType, Subcategory } from '@prisma/client';
 import { z } from 'zod';
 import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
@@ -97,7 +98,28 @@ router.delete('/auth/me', requireAuth, async (req: AuthRequest, res, next) => {
 router.get('/products', async (req, res, next) => {
     try {
         const q = z.object({ category: z.string().optional(), subcategory: z.string().optional(), skinType: z.string().optional(), undertone: z.string().optional(), finish: z.string().optional(), vegan: z.coerce.boolean().optional(), crueltyFree: z.coerce.boolean().optional(), waterproof: z.coerce.boolean().optional() }).parse(req.query);
-        const products = await prisma.product.findMany({ where: { ...(q.category ? { category: q.category as any } : {}), ...(q.subcategory ? { subcategory: q.subcategory } : {}), ...(q.skinType ? { skinTypes: { has: q.skinType } } : {}), ...(q.finish ? { finish: q.finish } : {}), ...(q.vegan ? { isVegan: true } : {}), ...(q.crueltyFree ? { isCrueltyFree: true } : {}), ...(q.waterproof ? { isWaterproof: true } : {}) }, include: { variants: { include: { batches: { where: { expirationDate: { gt: new Date() } }, select: { quantity: true } } } } } });
+        const where: Prisma.ProductWhereInput = {
+            ...(q.category ? { category: q.category as Category } : {}),
+            ...(q.subcategory ? { subcategory: q.subcategory as Subcategory } : {}),
+            ...(q.skinType ? { skinTypes: { has: q.skinType as SkinType } } : {}),
+            ...(q.finish ? { finish: q.finish } : {}),
+            ...(q.vegan ? { isVegan: true } : {}),
+            ...(q.crueltyFree ? { isCrueltyFree: true } : {}),
+            ...(q.waterproof ? { isWaterproof: true } : {}),
+        };
+        const products = await prisma.product.findMany({
+            where,
+            include: {
+                variants: {
+                    include: {
+                        batches: {
+                            where: { expirationDate: { gt: new Date() } },
+                            select: { quantity: true },
+                        },
+                    },
+                },
+            },
+        });
         res.json(products.map(p => ({ ...p, variants: p.variants.map(v => ({ ...v, stock: v.batches.reduce((s, b) => s + b.quantity, 0) })) })));
     }
     catch (e) {

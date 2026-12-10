@@ -57,6 +57,8 @@ enum PaymentMethod {
     DAVIPLATA 
     MASTERCARD
     VISA 
+    CARD_SIMULATED
+    ACADEMIC_SIMULATION
 }
 enum PaymentStatus { 
     PENDING 
