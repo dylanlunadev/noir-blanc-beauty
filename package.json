@@ -17,9 +17,7 @@
     "format:check": "prettier --check \"client/src/**/*.{ts,tsx,css}\" \"server/src/**/*.ts\" \"server/prisma/**/*.ts\""
   },
   "devDependencies": {
-    "@prisma/client": "^7.10.1",
     "concurrently": "^9.1.2",
-    "prettier": "^3.4.2",
-    "prisma": "8.0.0-rc.40"
+    "prettier": "^3.4.2"
   }
 }
