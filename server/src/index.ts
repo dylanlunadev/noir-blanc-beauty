@@ -7,6 +7,17 @@ app.use(cors({ origin: true, credentials: true }));
 app.use(express.json({ limit: '1mb' }));
 app.get('/api/health', (_req, res) => res.json({ ok: true, service: 'noir-blanc-api' }));
 app.use('/api', routes);
+app.use((err: any, req: any, res: any, next: any) => {
+    console.error('========== ERROR BACKEND ==========');
+    console.error('Ruta:', req.method, req.originalUrl);
+    console.error('Mensaje:', err.message);
+    console.error('Stack:', err.stack);
+    console.error('===================================');
+
+    res.status(500).json({
+        message: 'Ha ocurrido un error interno al procesar la solicitud. Inténtalo más tarde.'
+    });
+});
 app.use((err: any, _req: express.Request, res: express.Response, _next: express.NextFunction) => {
     console.error('[API error]', { name: err?.name, message: err?.message, code: err?.code, status: err?.status, meta: err?.meta });
     if (err?.name === 'ZodError') {
